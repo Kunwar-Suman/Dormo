@@ -1,0 +1,119 @@
+/* ItemList: table + cards layout */
+.item-list-page {
+  padding: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.item-list-page h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.item-list-page .btn-primary {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+}
+
+.item-list-page .btn-primary:hover {
+  background: #1d4ed8;
+}
+
+/* Table: hide on small screens */
+.list-wrap {
+  overflow-x: auto;
+}
+
+.item-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.item-table th,
+.item-table td {
+  padding: 0.6rem 0.5rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.item-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+.item-table a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.item-table a:hover {
+  text-decoration: underline;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions .btn {
+  margin-right: 0.5rem;
+}
+
+/* Cards: show only on small screens */
+.item-cards {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .list-wrap {
+    display: none;
+  }
+
+  .item-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .item-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1rem;
+    background: #fff;
+  }
+
+  .card-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .card-main a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .card-category {
+    font-size: 0.85rem;
+    color: #6b7280;
+  }
+
+  .card-price {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .card-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+}
